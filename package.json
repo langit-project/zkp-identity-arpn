@@ -1,0 +1,31 @@
+{
+  "name": "zkp-identity-framework",
+  "version": "1.0.0",
+  "description": "Hybrid ZKP & Merkle Tree Identity Implementation for IEEE Access",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx hardhat test",
+    "compile": "npx hardhat compile",
+    "deploy": "npx hardhat run scripts/deploy.js --network polygon"
+  },
+  "keywords": [
+    "zkp",
+    "identity",
+    "blockchain",
+    "merkle-tree",
+    "privacy"
+  ],
+  "author": "Langgeng Inovasi Teknologi Team",
+  "license": "MIT",
+  "dependencies": {
+    "circomlib": "^2.0.5",
+    "circomlibjs": "^0.1.7",
+    "dotenv": "^16.3.1",
+    "snarkjs": "^0.7.0",
+    "web3": "^1.10.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^3.0.0",
+    "hardhat": "^2.17.0"
+  }
+}
